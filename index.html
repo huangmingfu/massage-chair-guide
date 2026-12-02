@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>按摩椅选购指南（小白也能懂）· 2026 调研版</title>
+<meta name="description" content="用大白话讲清按摩椅 3D/4D 机芯、导轨、气囊等知识，附最新款推荐、历史价格走势与双12/618购买时机分析，数据带来源与日期。" />
+<style>
+  :root{
+    --ink:#172523;
+    --muted:#5e6f6b;
+    --paper:#f6f2ea;
+    --card:#ffffff;
+    --brand:#0e7c66;
+    --brand-deep:#0a5245;
+    --brand-soft:#e7f2ee;
+    --accent:#c97b4a;
+    --accent-soft:#fbeee4;
+    --gold:#b8892b;
+    --line:#e8e1d5;
+    --line-2:#efe9de;
+    --shadow:0 10px 30px rgba(20,50,45,.08);
+    --shadow-sm:0 4px 14px rgba(20,50,45,.07);
+    --radius:20px;
+    --maxw:1140px;
+    --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;font-family:var(--font);color:var(--ink);
+    background:var(--paper);
+    line-height:1.72;-webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+
+  /* top bar */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,242,234,.86);
+    backdrop-filter:saturate(160%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar .inner{display:flex;align-items:center;justify-content:space-between;height:60px;gap:14px;}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.4px;color:var(--brand-deep);}
+  .brand .logo{
+    width:30px;height:30px;border-radius:9px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+    position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);
+  }
+  .brand .logo::after{content:"";position:absolute;inset:8px 8px auto 8px;height:6px;border-radius:4px;background:rgba(255,255,255,.85);box-shadow:0 8px 0 rgba(255,255,255,.5);}
+  .nav{display:flex;gap:4px;flex-wrap:wrap;}
+  .nav a{
+    font-size:14px;color:var(--muted);padding:8px 12px;border-radius:10px;font-weight:600;
+  }
+  .nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+  .nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 10px;font-weight:700;color:var(--brand-deep);cursor:pointer;}
+  @media (max-width:860px){
+    .nav{display:none;}
+    .nav.open{display:flex;position:absolute;top:60px;right:16px;left:16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:var(--shadow);flex-direction:column;}
+    .nav-toggle{display:inline-block;}
+  }
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1200px 400px at 85% -10%, rgba(201,123,74,.30), transparent 60%),
+      radial-gradient(900px 480px at 0% 0%, rgba(14,124,102,.55), transparent 62%),
+      linear-gradient(135deg,#0b3f35 0%,#0e5b4b 45%,#0b463b 100%);
+    color:#eaf4f0;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);
+    background-size:22px 22px;opacity:.5;
+  }
+  .hero .inner{position:relative;z-index:2;padding:64px 0 56px;}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:2px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 14px;border-radius:999px;color:#dff0ea;}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:#7fe0c3;box-shadow:0 0 10px #7fe0c3;}
+  h1.title{font-size:clamp(28px,5.2vw,52px);line-height:1.18;margin:18px 0 10px;font-weight:900;letter-spacing:-.5px;}
+  h1.title .hl{color:#8ff0d3;}
+  .lede{font-size:clamp(15px,2.1vw,19px);color:#cfe6df;max-width:760px;}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;}
+  .chip{font-size:13px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);color:#e9f5f1;padding:7px 14px;border-radius:999px;font-weight:600;}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:800;font-size:15px;border:1px solid transparent;cursor:pointer;}
+  .btn-primary{background:#8ff0d3;color:#083a30;box-shadow:0 8px 22px rgba(143,240,211,.25);}
+  .btn-primary:hover{text-decoration:none;background:#a6f5de;}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#eaf4f0;border-color:rgba(255,255,255,.28);}
+  .btn-ghost:hover{text-decoration:none;background:rgba(255,255,255,.16);}
+
+  /* disclaimer ribbon */
+  .ribbon{
+    background:#fff6ea;border:1px solid #f0dcbf;color:#7a5326;
+    border-radius:14px;padding:14px 16px;margin:-30px auto 0;max-width:var(--maxw);
+    position:relative;z-index:5;box-shadow:var(--shadow-sm);
+    font-size:13.5px;display:flex;gap:12px;align-items:flex-start;
+  }
+  .ribbon .ico{flex:none;width:22px;height:22px;border-radius:50%;background:#e9b26a;color:#fff;font-weight:900;display:grid;place-items:center;font-size:14px;margin-top:1px;}
+  .ribbon b{color:#6b4718;}
+
+  /* generic section */
+  section{padding:56px 0;scroll-margin-top:72px;}
+  .sec-head{max-width:820px;margin-bottom:30px;}
+  .kicker{font-size:13px;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;}
+  h2{font-size:clamp(22px,3.4vw,34px);line-height:1.25;margin:8px 0 10px;letter-spacing:-.4px;font-weight:900;}
+  h2 .num{color:var(--brand);}
+  .sec-head p{color:var(--muted);margin:0;font-size:15.5px;}
+  .divider{height:1px;background:var(--line);border:0;margin:0;}
+
+  /* conclusion trio */
+  .concl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  @media (max-width:820px){.concl{grid-template-columns:1fr;}}
+  .concl .c{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm);}
+  .concl .c .t{font-weight:900;font-size:17px;margin-bottom:6px;display:flex;align-items:center;gap:8px;}
+  .concl .c .t .n{width:26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:14px;flex:none;}
+  .concl .c p{margin:0;color:var(--muted);font-size:14.5px;}
+
+  /* knowledge cards */
+  .k-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+  @media (max-width:760px){.k-grid{grid-template-columns:1fr;}}
+  .k-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;}
+  .k-card .tag{display:inline-block;font-size:12px;font-weight:800;color:var(--brand-deep);background:var(--brand-soft);padding:3px 10px;border-radius:999px;margin-bottom:10px;}
+  .k-card h3{margin:4px 0 8px;font-size:19px;}
+  .k-card p{margin:0 0 10px;color:var(--muted);font-size:14.5px;}
+  .baby{background:linear-gradient(180deg,#f3fbf7,#eaf6f1);border:1px dashed #b7e0d1;border-radius:14px;padding:12px 14px;font-size:14.5px;color:#24594c;margin-top:8px;}
+  .baby b{color:#0e5b4b;}
+  .k-card ul{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px;}
+  .k-card li{margin:5px 0;}
+
+  /* dimension table */
+  .dim-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--card);}
+  table.dim{border-collapse:collapse;width:100%;min-width:640px;font-size:14px;}
+  table.dim th,table.dim td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-2);}
+  table.dim th{background:#f4efe6;font-size:13px;color:#4f5f5a;letter-spacing:.3px;}
+  table.dim tr:last-child td{border-bottom:0;}
+  .pill{display:inline-block;font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;}
+  .p-1d{background:#f0e7dc;color:#8a6a44;}
+  .p-2d{background:#e7eef5;color:#3a6a92;}
+  .p-3d{background:var(--brand-soft);color:var(--brand-deep);}
+  .p-4d{background:#e9e3f7;color:#5b3ea8;}
+  .p-x{background:#fbe9e6;color:#b23b2c;}
+  .bar{height:8px;border-radius:6px;background:#eee7da;overflow:hidden;margin-top:6px;max-width:130px;}
+  .bar > i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--brand),#5bc39f);}
+
+  /* product cards */
+  .prod-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+  @media (max-width:820px){.prod-grid{grid-template-columns:1fr;}}
+  .prod{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;position:relative;transition:transform .18s ease,box-shadow .18s ease;}
+  .prod:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .prod .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;}
+  .prod .name{font-size:20px;font-weight:900;line-height:1.3;}
+  .prod .brandname{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:.5px;margin-top:2px;}
+  .badge{font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px;white-space:nowrap;}
+  .b-flagship{background:#0e5b4b;color:#d9f6ec;}
+  .b-value{background:var(--accent);color:#fff;}
+  .b-balance{background:var(--brand-soft);color:var(--brand-deep);}
+  .b-premium{background:#5b3ea8;color:#efe9ff;}
+  .price{display:flex;align-items:baseline;gap:8px;margin:16px 0 2px;flex-wrap:wrap;}
+  .price .big{font-size:26px;font-weight:900;color:var(--brand-deep);letter-spacing:-.5px;}
+  .price .unit{font-size:13px;color:var(--muted);font-weight:600;}
+  .src{font-size:12px;color:#8a968f;margin-top:2px;}
+  .prod ul.feats{list-style:none;margin:14px 0 0;padding:0;font-size:14.3px;}
+  .prod ul.feats li{position:relative;padding-left:20px;margin:8px 0;color:#42524e;}
+  .prod ul.feats li::before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:3px;background:var(--brand);}
+  .prod .note{margin-top:14px;font-size:13px;color:#7d5a2f;background:#fff7ec;border:1px solid #f0e0c6;border-radius:12px;padding:10px 12px;}
+  .prod .who{margin-top:12px;font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:12px;}
+  .prod .who b{color:#33433f;}
+
+  /* featured value */
+  .feature{background:linear-gradient(135deg,#12463c,#0c6b57 60%,#0f5145);color:#eaf6f1;border-radius:24px;padding:30px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;margin-top:20px;}
+  @media (max-width:760px){.feature{grid-template-columns:1fr;}}
+  .feature .badge{background:#8ff0d3;color:#083a30;}
+  .feature h3{font-size:26px;margin:10px 0 4px;font-weight:900;}
+  .feature .fp{font-size:34px;font-weight:900;color:#8ff0d3;letter-spacing:-.5px;}
+  .feature .fp small{font-size:14px;color:#bfe3d8;font-weight:600;}
+  .feature p{color:#cfe6df;margin:6px 0 0;font-size:14.5px;}
+  .feature ul{list-style:none;padding:0;margin:16px 0 0;font-size:14px;color:#dbeee7;}
+  .feature ul li{padding-left:22px;position:relative;margin:8px 0;}
+  .feature ul li::before{content:"";position:absolute;left:2px;top:8px;width:9px;height:9px;border-radius:50%;background:#8ff0d3;}
+  .feature .fsrc{font-size:12px;color:#a9ccc1;margin-top:14px;}
+
+  /* charts */
+  .charts{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  @media (max-width:820px){.charts{grid-template-columns:1fr;}}
+  .chartcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm);}
+  .chartcard h3{margin:0 0 2px;font-size:17px;}
+  .chartcard .sub{font-size:12.5px;color:var(--muted);margin-bottom:16px;}
+  .bars{display:flex;align-items:flex-end;gap:10px;height:190px;padding-top:10px;overflow-x:auto;}
+  .barcol{flex:1;min-width:46px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;}
+  .barcol .v{font-size:12px;font-weight:800;color:var(--brand-deep);margin-bottom:6px;white-space:nowrap;}
+  .barcol .barv{width:100%;max-width:58px;border-radius:10px 10px 6px 6px;background:linear-gradient(180deg,#3fbf9b,#0e7c66);transition:height .5s ease;box-shadow:inset 0 -3px 0 rgba(0,0,0,.06);}
+  .barcol .barv.low{background:linear-gradient(180deg,#e0a86a,#c97b4a);}
+  .barcol .d{font-size:11px;color:var(--muted);margin-top:8px;white-space:nowrap;transform:rotate(0);}
+  .chart-note{font-size:12.5px;color:#7d5a2f;background:#fff7ec;border:1px solid #f0e0c6;border-radius:12px;padding:10px 12px;margin-top:14px;}
+
+  /* timing */
+  .timing-note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm);margin-bottom:18px;font-size:14.5px;color:#42524e;}
+  .timing-note b{color:var(--brand-deep);}
+  .plan{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  @media (max-width:760px){.plan{grid-template-columns:1fr;}}
+  .plan .p{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm);}
+  .plan .p.rec{border:2px solid var(--brand);box-shadow:0 10px 30px rgba(14,124,102,.14);}
+  .plan .p .flag{font-size:12px;font-weight:800;letter-spacing:1px;color:#fff;background:var(--brand);display:inline-block;padding:4px 12px;border-radius:999px;margin-bottom:12px;}
+  .plan .p.wait .flag{background:var(--accent);}
+  .plan .p h3{margin:0 0 8px;font-size:20px;}
+  .plan .p p{margin:0 0 10px;color:var(--muted);font-size:14.5px;}
+  .plan .p ul{margin:0;padding-left:18px;color:#42524e;font-size:14px;}
+  .plan .p li{margin:6px 0;}
+
+  .bestdates{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--card);margin-top:20px;}
+  table.bd{border-collapse:collapse;width:100%;min-width:640px;font-size:14px;}
+  table.bd th,table.bd td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line-2);}
+  table.bd th{background:#f4efe6;font-size:13px;color:#4f5f5a;}
+  table.bd tr:last-child td{border-bottom:0;}
+  table.bd .hi{color:var(--brand-deep);font-weight:800;}
+
+  /* legend */
+  .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);margin-top:8px;}
+  .legend span{display:inline-flex;align-items:center;gap:6px;}
+  .legend i{width:10px;height:10px;border-radius:3px;display:inline-block;}
+  .lg-high{background:var(--brand);}
+  .lg-mid{background:var(--gold);}
+  .lg-warn{background:#d0553f;}
+
+  /* sources */
+  .sources{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 24px;box-shadow:var(--shadow-sm);}
+  .sources ol{margin:14px 0;padding-left:20px;font-size:13.5px;color:#4d5c58;}
+  .sources li{margin:8px 0;word-break:break-all;}
+  .sources li .dt{color:#8a968f;font-size:12.5px;}
+  .disclaim{background:#fbf1ee;border:1px solid #efd4cc;border-radius:16px;padding:18px 20px;color:#7c3a2e;font-size:13.5px;margin-top:20px;}
+  .disclaim b{color:#5e2a20;}
+
+  /* footer */
+  footer{background:#0b3f35;color:#bcd8d0;padding:34px 0;margin-top:20px;}
+  footer .inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;font-size:13.5px;}
+  footer a{color:#8ff0d3;}
+
+  /* back to top */
+  #totop{position:fixed;right:18px;bottom:18px;z-index:60;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:18px;font-weight:900;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s;}
+  #totop.show{opacity:1;pointer-events:auto;}
+
+  .tiny{font-size:12px;color:#8a968f;}
+  .warn-flag{display:inline-block;font-size:11px;font-weight:800;color:#b23b2c;background:#fbe9e6;border:1px solid #f2c8c0;padding:1px 8px;border-radius:999px;margin-left:6px;}
+</style>
+</head>
+<body>
+
+<!-- ================= TOP BAR ================= -->
+<header class="topbar">
+  <div class="wrap inner">
+    <div class="brand"><span class="logo" aria-hidden="true"></span>按摩椅选购指南</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航">目录</button>
+    <nav class="nav" id="nav">
+      <a href="#concl">先看结论</a>
+      <a href="#basics">小白科普</a>
+      <a href="#picks">推荐清单</a>
+      <a href="#prices">价格走势</a>
+      <a href="#timing">何时买</a>
+      <a href="#sources">数据来源</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap inner">
+    <span class="eyebrow"><span class="dot"></span>2026 调研版 · 用大白话讲清楚</span>
+    <h1 class="title">买按摩椅不交智商税<br>看这一页就<span class="hl">够了</span></h1>
+    <p class="lede">三岁小孩也能听懂：什么是 3D、4D 机芯？导轨、气囊、零重力是干嘛的？哪些最新款口碑好？双 12 买还是等 618？——所有价格都标了<strong>来源和日期</strong>，不确定的地方都打了标记。</p>
+    <div class="chips">
+      <span class="chip">机芯 / 导轨 / 气囊全讲</span>
+      <span class="chip">最新款推荐 + 性价比之选</span>
+      <span class="chip">带日期的历史价格</span>
+      <span class="chip">双12 vs 618 购买时机</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#picks">直接看推荐清单</a>
+      <a class="btn btn-ghost" href="#basics">我不懂，先科普</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= DISCLAIMER RIBBON ================= -->
+<div class="wrap">
+  <div class="ribbon" role="note">
+    <span class="ico">!</span>
+    <div><b>先说清楚（很重要）：</b>本页所有价格均为「公开渠道在标注日期采集的参考价/到手价」，<b>不是实时官方报价</b>。按摩椅价格波动极大，且受<b>国家补贴、地区、优惠券、会员</b>影响，同一台机器不同人到手价能差几百甚至上千元。下单前请务必到<b>品牌官方旗舰店</b>或比价工具（慢慢买 / 什么值得买）核对。凡标「待核实 / 参考」的数据都属非官方爆料，仅供参考。</div>
+  </div>
+</div>
+
+<!-- ================= 1. 先看结论 ================= -->
+<section id="concl">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">TL;DR</div>
+      <h2><span class="num">01</span> 太长了不看版：三句话结论</h2>
+      <p>先把结论摆出来，后面再慢慢解释为什么。</p>
+    </div>
+    <div class="concl">
+      <div class="c">
+        <div class="t"><span class="n">1</span>买什么档位</div>
+        <p>预算够就上 <b>万元左右的「真 3D / 4D」大牌</b>（荣泰、奥佳华这类有自己工厂、5 年质保的国产头部）。<b>5000 元以下慎入</b>，很多是贴牌货；2000 档凑合能当入门玩，但别期待太多。</p>
+      </div>
+      <div class="c">
+        <div class="t"><span class="n">2</span>认什么参数</div>
+        <p>记住一句话：<b>机芯是手，导轨是路，气囊是抱抱。</b>机芯至少 3D（能手往前顶），看到「5D / 8D / 12D」直接当广告词跳过。导轨选 SL，气囊看覆盖不是只看数量。</p>
+      </div>
+      <div class="c">
+        <div class="t"><span class="n">3</span>什么时候买</div>
+        <p>不着急、想最便宜：<b>等次年的 618 开门红（5 月 30 日晚 8 点）</b>，大家电国补+平台叠加最猛。急着用/想赶双 12：<b>12 月 4 日晚 8 点</b>那波可以下手，但别指望比双 11 更低。</p>
+      </div>
+    </div>
+    <div class="legend" style="margin-top:18px;">
+      <span><i class="lg-high"></i>高可信：多来源一致</span>
+      <span><i class="lg-mid"></i>中可信：单一来源/导购</span>
+      <span><i class="lg-warn"></i>待核实：第三方爆料，可能变动</span>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ================= 2. 小白科普 ================= -->
+<section id="basics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">BASICS</div>
+      <h2><span class="num">02</span> 小白科普：按摩椅到底怎么选</h2>
+      <p>把复杂的参数翻译成「人话」和「打比方」。先懂这几件事，销售再忽悠也忽悠不到你。</p>
+    </div>
+
+    <!-- 机芯 -->
+    <div class="k-grid">
+      <div class="k-card">
+        <span class="tag">核心中的核心</span>
+        <h3>机芯：按摩师的那双手</h3>
+        <p>机芯就是按摩椅里真正「捏你」的机械手，一台椅子好不好，七成看它。</p>
+        <div class="baby"><b>给三岁小孩讲：</b>机芯就像请来的按摩师傅。有的师傅只会盯着一个点戳（1D），有的会上下左右走（2D），有的手还会「往里顶」按到肉里（3D），最厉害的会边按边看你的表情，力气忽轻忽重（4D）。</div>
+        <ul>
+          <li><b>1D：</b>只会原地揉，基本等于按摩靠垫。</li>
+          <li><b>2D：</b>能上下左右走，但力气固定，按肩合适、按腰可能就疼。</li>
+          <li><b>3D：</b>多了「往前顶」的能力，能按到深层——这是中高端的入门线。</li>
+          <li><b>4D：</b>在 3D 上加了「脑子」，会看情况实时调快慢轻重。真 4D 一般 2 万以上。</li>
+          <li><b>5D/8D/12D：</b>纯营销话术，国标里没有，别当回事。</li>
+        </ul>
+      </div>
+
+      <div class="k-card">
+        <span class="tag">路线</span>
+        <h3>导轨：按摩师走的那条「滑梯」</h3>
+        <p>导轨决定机械手能从哪里走到哪里。常见有直导轨、S 型、L 型、SL 型。</p>
+        <div class="baby"><b>给三岁小孩讲：</b>导轨就是按摩师的跑道。SL 型跑道又长又弯，能贴着你的背，从脖子一直走到屁股。跑道太短，腰和屁股就没人管。</div>
+        <ul>
+          <li><b>首选 SL 型</b>，长度 120–140cm 已经够用；身高 175cm 以上建议 ≥125cm。</li>
+          <li>太短（110cm 以下）或太长（140cm 以上）都别盲目追。</li>
+          <li>柔性导轨 / 双滑槽是升级版，贴合更好但看调校。</li>
+        </ul>
+      </div>
+
+      <div class="k-card">
+        <span class="tag">辅助但重要</span>
+        <h3>气囊：会充气放气的「抱抱手」</h3>
+        <p>机械手顾不到的地方（肩、手臂、小腿、脚），靠气囊挤压按摩。</p>
+        <div class="baby"><b>给三岁小孩讲：</b>气囊像很多只会鼓起来又瘪下去的小手，专门抱你的胳膊、小腿和脚，给你「捏一捏」。</div>
+        <ul>
+          <li>数量常见 35–60 个，但<b>不是越多越好</b>，要看<b>覆盖部位和面积</b>。</li>
+          <li>再看<b>气泵规格</b>（15–35L，越大越有劲）和<b>独立气阀数量</b>（8 组以上较好）。</li>
+          <li>只吹数量、不提气泵气阀的，多半在忽悠。</li>
+        </ul>
+      </div>
+
+      <div class="k-card">
+        <span class="tag">进阶</span>
+        <h3>双机芯：两个师傅同时按</h3>
+        <p>「双机芯」= 上下各一套机芯一起工作，效率更高。</p>
+        <div class="baby"><b>给三岁小孩讲：</b>普通椅子只有一个师傅，先按完背再按腿；双机芯像有两个师傅，一个按上半身、一个按下半身，同时来。</div>
+        <ul>
+          <li><b>真双机芯：</b>上下都是 3D/4D 级别，能各自调力度。</li>
+          <li><b>假双机芯：</b>上面给个 4D、下面塞个 1D 滚珠，纯凑数——买前问清楚。</li>
+        </ul>
+      </div>
+
+      <div class="k-card">
+        <span class="tag">细节体验</span>
+        <h3>电动腿 vs 弹簧腿 / 零重力 / 热敷</h3>
+        <p>这些是「舒服不舒服」的关键细节。</p>
+        <div class="baby"><b>给三岁小孩讲：</b>电动腿像电梯自己会伸缩，不用你蹬；弹簧腿要你拿脚使劲踩。<b>零重力</b>像宇航员躺着，腿抬高、腰不累。<b>热敷</b>就是给你的腰和腿盖了条暖宝宝。</div>
+        <ul>
+          <li>身高 175cm 以上优先<b>电动小腿伸缩</b>，弹簧腿会反顶、不舒服。</li>
+          <li>零重力基本是标配，看角度和贴合。</li>
+          <li>热敷部位越多越好（腰/腿/膝/肩），冬天很加分。</li>
+        </ul>
+      </div>
+
+      <div class="k-card">
+        <span class="tag">避坑</span>
+        <h3>重量、坐宽、体型检测</h3>
+        <p>几个能一眼看出用不用料的小指标。</p>
+        <div class="baby"><b>给三岁小孩讲：</b>椅子越重通常越结实（像胖胖的桌子更稳）。坐宽要够宽才不夹人。体型检测就是椅子先「量一下你多高多胖」，再决定怎么按。</div>
+        <ul>
+          <li><b>净重</b> 75–110kg 正常，<b>低于 75kg 谨慎、低于 60kg 别买</b>（可能木头骨架）。</li>
+          <li><b>坐宽 ≥ 50cm</b> 更舒服，大体重更要注意。</li>
+          <li>机芯材质：<b>全精钢 &gt; 半精钢半塑料 &gt; 全塑料（避开）</b>；南方潮湿慎选金属曲臂。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 维度对比表 -->
+    <div class="sec-head" style="margin-top:44px;">
+      <div class="kicker">CHEAT SHEET</div>
+      <h2 style="font-size:clamp(20px,2.8vw,26px)">一张表看懂 1D / 2D / 3D / 4D</h2>
+      <p>依据 GB/T 26182-2022《家用和类似用途保健按摩椅》对机芯的维度定义整理。注意这是「推荐性」国标，很多商家并不严格执行。</p>
+    </div>
+    <div class="dim-wrap">
+      <table class="dim">
+        <thead>
+          <tr><th style="width:80px;">等级</th><th>能做什么</th><th>大比方</th><th style="width:150px;">活动维度</th><th style="width:220px;">常见价位 / 提醒</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="pill p-1d">1D</span></td>
+            <td>固定点按摩，不会移动</td>
+            <td>只会戳一个地方的死心眼新手</td>
+            <td>1 维<div class="bar"><i style="width:25%"></i></div></td>
+            <td>按摩靠垫级别，不建议当主力椅</td>
+          </tr>
+          <tr>
+            <td><span class="pill p-2d">2D</span></td>
+            <td>沿导轨上下左右移动，力度固定</td>
+            <td>会走但不会「往肉里顶」</td>
+            <td>2 维<div class="bar"><i style="width:50%"></i></div></td>
+            <td>8000 元以下出货最多；常被包装成「柔性3D」</td>
+          </tr>
+          <tr>
+            <td><span class="pill p-3d">3D</span></td>
+            <td>多了前后「顶出」，力度可调</td>
+            <td>能按进肌肉的熟练师傅</td>
+            <td>3 维<div class="bar"><i style="width:75%"></i></div></td>
+            <td><b>中高端标配，选购的底线</b>；真3D多是气囊/齿轮结构</td>
+          </tr>
+          <tr>
+            <td><span class="pill p-4d">4D</span></td>
+            <td>3D + 空间轨迹规划 + 传感反馈，实时调力度速度</td>
+            <td>会看你反应、轻重缓急的老中医</td>
+            <td>4 维<div class="bar"><i style="width:100%"></i></div></td>
+            <td>真 4D 一般 2 万以上；万元档多为「类4D」</td>
+          </tr>
+          <tr>
+            <td><span class="pill p-x">5D+</span></td>
+            <td>没有国标定义</td>
+            <td>纯广告词</td>
+            <td>—</td>
+            <td><b>直接跳过</b>，多为噱头</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny" style="margin-top:12px;">来源：GB/T 26182-2022 相关解读 + 知乎多篇拆机/选购文（2025 年）。「真 3D / 真 4D」的判定详见文末来源。</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ================= 3. 推荐清单 ================= -->
+<section id="picks">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">RECOMMEND</div>
+      <h2><span class="num">03</span> 推荐清单（口碑好 · 较新款）</h2>
+      <p>下面按「旗舰 / 均衡 / 高端」分组，最后单独给你一款<b>性价比之选</b>。价格都标了来源日期，注意看每张卡下面的「注意」。</p>
+    </div>
+
+    <div class="prod-grid">
+      <!-- 荣泰A70Max -->
+      <div class="prod">
+        <div class="top">
+          <div>
+            <div class="name">荣泰 A70Max（拉伸²按摩机器人）</div>
+            <div class="brandname">ROTAI 荣泰 · 2025 年 7 月上市 · 2026 AWE 艾普兰创新奖</div>
+          </div>
+          <span class="badge b-flagship">旗舰 · 最新</span>
+        </div>
+        <div class="price"><span class="big">约 ¥19,800–22,800</span><span class="unit">到手/国补价区间</span></div>
+        <div class="src">来源：网易(2026-04-30) 国补价 19,800；什么值得买(2026-07-18) 官方定价约 22,800；中国家电网(2026-03-12) 定价 29,800。<span class="warn-flag">价格待核实</span></div>
+        <ul class="feats">
+          <li>上机芯灵犀 4D 精感 4.0 + 下机芯灵犀 3D，<b>真双机芯</b>（上下都 3D/4D 级）</li>
+          <li>Bi-Stretch 拉伸²系统，<b>左右腿能独立交替拉伸</b>，久坐救星</li>
+          <li>160° 黄金角柔性导轨、38 个气囊、腰腿双热敷、5 年整机全保</li>
+        </ul>
+        <div class="note">注意：官方「定价」很高（2.3–3 万），但常有国补/大促把到手价拉到 2 万附近；淘宝上 1 万出头的多为第三方便宜链接，非官方，谨慎。</div>
+        <div class="who"><b>适合：</b>预算充足、久坐腰酸、想要「拉伸+双机芯」一步到位的人。</div>
+      </div>
+
+      <!-- 奥佳华7608TEN+4.0 -->
+      <div class="prod">
+        <div class="top">
+          <div>
+            <div class="name">奥佳华 OG7608 TEN+ 4.0</div>
+            <div class="brandname">OGAWA 奥佳华 · 7608 系列口碑爆款的最新 4.0 版</div>
+          </div>
+          <span class="badge b-balance">均衡 · 口碑爆款</span>
+        </div>
+        <div class="price"><span class="big">约 ¥6,800–9,600</span><span class="unit">随补贴波动大</span></div>
+        <div class="src">来源：什么值得买(2026-10-28) 8598.6 元(国补+券)；太平洋(2026-10-16) 约 6789–7299；中关村在线(2026-08-30) 9569。<span class="warn-flag">区间差异大</span></div>
+        <ul class="feats">
+          <li>4D 筋膜大师机芯，按摩深度约 10cm，7 个电机驱动</li>
+          <li><b>GSR 酸痛侦测</b>：握一下手柄，自动测出酸痛点再定制方案（万元档少见）</li>
+          <li>68 种手法 / 29 套程序、170° 平躺、60 组气囊、核心部件终身质保</li>
+        </ul>
+        <div class="note">注意：单 4D 机芯路线（不是双机芯），调校偏柔和、怕疼的人友好；追求「大力」的可能觉得不够猛。</div>
+        <div class="who"><b>适合：</b>全家共用、想要智能+舒服、预算 7–9 千的人（本页「中端性价比」首选）。</div>
+      </div>
+
+      <!-- 荣泰A52Max 3.0 -->
+      <div class="prod">
+        <div class="top">
+          <div>
+            <div class="name">荣泰 A52Max 3.0</div>
+            <div class="brandname">ROTAI 荣泰 · 万元档热销 · 腿足强项</div>
+          </div>
+          <span class="badge b-balance">均衡 · 腿足强</span>
+        </div>
+        <div class="price"><span class="big">约 ¥7,100–10,000</span><span class="unit">3.0 版，叠加补贴后</span></div>
+        <div class="src">来源：太平洋(2026-10-16) 到手约 7100–7200(3.0)；另有官方旗舰店「双11新品首发」标价 21,999（疑为标价非到手）。<span class="warn-flag">价格待核实</span></div>
+        <ul class="feats">
+          <li>灵犀 4D 2.0 机芯，<b>1431mm 超长 SL 导轨</b>（覆盖头颈到臀腿）</li>
+          <li>360° 玲珑腿足系统，小腿电动伸缩（最长前伸 13cm）</li>
+          <li>40 个气囊、恒温热敷、门店多可先试坐、5 年质保</li>
+        </ul>
+        <div class="note">注意：同型号有 2.0 / 3.0 版本，买前一定看清是 3.0；网上标价和到手价差距大，以旗舰店实付为准。</div>
+        <div class="who"><b>适合：</b>重视腿足按摩、想先去线下体验、追求均衡的人。</div>
+      </div>
+
+      <!-- 西屋S810 -->
+      <div class="prod">
+        <div class="top">
+          <div>
+            <div class="name">西屋 S810（WMC-S810）</div>
+            <div class="brandname">Westinghouse 西屋 · 高端旗舰</div>
+          </div>
+          <span class="badge b-premium">高端 · 豪华</span>
+        </div>
+        <div class="price"><span class="big">约 ¥28,000–29,000</span><span class="unit">国补/活动到手</span></div>
+        <div class="src">来源：逛丢(2026-05-27) 国补到手 ≤28199；中关村在线 原价 49999 活动 28259；另有双11 国补后 28999。<span class="warn-flag">价格待核实</span></div>
+        <ul class="feats">
+          <li>专利「双 4D 冥想机芯」+ 双 AI 体型检测</li>
+          <li>顶配腿足 SPA（脚底刮痧 + 腿肚滚轮）、手部顶揉滚轮</li>
+          <li>7 寸液晶大屏，操作直观</li>
+        </ul>
+        <div class="note">注意：西屋多为代工生产、线下门店少、质保通常 3 年（不如国产头部 5 年）；预算充足、追求豪华感再考虑。</div>
+        <div class="who"><b>适合：</b>预算很足、要「洋品牌面子 + 顶配腿足」的人。</div>
+      </div>
+    </div>
+
+    <!-- 性价比之选 -->
+    <div class="feature">
+      <div>
+        <span class="badge">性价比之选 · 本页主推</span>
+        <h3>京东京造 H5S</h3>
+        <div class="fp">约 ¥2,499–2,959 <small>（历史低价常见）</small></div>
+        <p>入门价位里少见的「真 3D 弹力机芯 + 7 寸大屏 + 零重力」。价格便宜、口碑不错（京东好评率约 98%），适合第一次买、预算有限、先体验一下的人。</p>
+        <ul>
+          <li>3D 弹力机芯，揉捏/拍颤/揉锤/捶打/刮痧/指压 6 大手法</li>
+          <li>霍尔传感器自动体形检测，一家人不同身材都能用</li>
+          <li>零重力 + 腰部热敷，父母长辈也能上手</li>
+        </ul>
+        <div class="fsrc">来源：什么值得买(10-29) 2499 元(晒单再返，历史低价，618 价 2959)；中关村在线(2025-09-28) 2898。价格波动大，以当日为准。</div>
+      </div>
+      <div>
+        <div style="background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:20px;">
+          <div style="font-size:13px;color:#bfe3d8;font-weight:700;letter-spacing:1px;margin-bottom:10px;">预算再高一点的性价比备选</div>
+          <div style="color:#eaf6f1;font-size:14.5px;line-height:2;">
+            · <b>奥佳华 7508Pro+</b>：约 4,500–5,600 元，2 代 3D 精钢机芯、SL 导轨<br>
+            · <b>德奈福 M5</b>：约 4,999 元，3D 精钢机芯 + 电动小腿 + 小腿气囊揉搓<br>
+            · <b>海尔 H3-317</b>：国补后约 3,999 元<br>
+            · <b>荣泰 S56Pro</b>：约 5,949 元（注意：宣称「4D」实为 3D、且为塑料机芯）
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="tiny" style="margin-top:14px;">说明：以上多为 2025–2026 年的在售型号；「最新款」以 2025 年下半年至 2026 年上市为准。各品牌每年会出小改款，具体以官方在售为准。</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ================= 4. 价格走势 ================= -->
+<section id="prices">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">PRICE HISTORY</div>
+      <h2><span class="num">04</span> 最近的历史价格（带日期）</h2>
+      <p>下面是我在公开渠道能查到的、<b>带明确日期</b>的参考到手价。柱子越高越贵。请注意：这些是「爆料/导购价」，含各种券和国补，换个人、换个地区可能就不一样。</p>
+    </div>
+
+    <div class="charts">
+      <div class="chartcard">
+        <h3>奥佳华 7608TEN+ 4.0（京东参考到手价）</h3>
+        <div class="sub">数据点均来自公开爆料，取「券后/国补后实付」</div>
+        <div class="bars" id="chartA"></div>
+        <div class="chart-note">另有来源（太平洋 2026-10-16）称 4.0 版叠加补贴可到 <b>¥6,789–7,299</b>，比上表更低——说明大促/国补力度差异非常大，属「待核实」低位。</div>
+      </div>
+
+      <div class="chartcard">
+        <h3>京东京造 H5S（参考到手价）</h3>
+        <div class="sub">入门款，价格随大促明显下探</div>
+        <div class="bars" id="chartB"></div>
+        <div class="chart-note">该款曾在 2026-10-30 双11 现货期出现 <b>¥2,499</b> 的历史低价（晒单再返），明显低于 618 的约 ¥2,959。</div>
+      </div>
+    </div>
+    <p class="tiny" style="margin-top:14px;">图表仅用于展示「价格随时间波动」的趋势，不代表未来价格，也不构成「某某最低价」的承诺。</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ================= 5. 购买时机 ================= -->
+<section id="timing">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">WHEN TO BUY</div>
+      <h2><span class="num">05</span> 双 12 买，还是等 618？</h2>
+      <p>今天（2026-12-02）正好卡在双 12 前夜。下面按「你现在到底急不急」给你两条路，最后附最佳下单日期表。</p>
+    </div>
+
+    <div class="timing-note">
+      <b>先看几个关键事实（都带来源）：</b><br>
+      1）2026 双 12：淘宝天猫 <b>12 月 4 日 20:00</b> 开卖，持续到 12 月 14 日；抖音 12 月 5 日启动。（粉象比价 2026-11-27）<br>
+      2）双 12 不一定比双 11 便宜：抽查 400 款商品，现价比双 11 最低价更便宜的只有 <b>21.7%</b>，更贵的达 <b>45.4%</b>。（粉象比价 2026-11-20）<br>
+      3）按摩椅属大家电：<b>618 因上半年国补额度充足 + 平台叠加，通常是全年最划算</b>；双 11、双 12 次之，双 12 更多是清老款尾货。（新浪/知卡 2026-10~11）<br>
+      4）12 月属于「年底清库存 + 双 12」，<b>部分尾货甚至低于双 11，但库存有限、多为老款</b>。（知卡 2026-10-03）
+    </div>
+
+    <div class="plan">
+      <div class="p rec">
+        <span class="flag">方案 A · 想现在买 / 赶双 12 送礼</span>
+        <h3>那就蹲双 12，12 月 4 日晚 8 点</h3>
+        <p>如果你最近就想用、或者要过年送父母，别再干等半年。双 12 可以买，但要摆正预期：<b>不一定比刚过去的双 11 便宜</b>。</p>
+        <ul>
+          <li>重点蹲 <b>12 月 4 日 20:00 开场</b>那一波，券和库存最集中。</li>
+          <li>一定叠上<b>国补 + 平台券 + 店铺券 + 以旧换新</b>，能省一大截。</li>
+          <li>下单前确认<b>价保</b>（30 天内降价可退差），别买在「先涨后降」的虚高期。</li>
+          <li>热门<b>新款</b>双 12 折扣可能不大，双 12 更适合捡<b>旧款/尾货</b>的好价。</li>
+        </ul>
+      </div>
+      <div class="p wait">
+        <span class="flag">方案 B · 不着急 / 想买最便宜</span>
+        <h3>那就等次年 618 开门红（5 月 30 日晚 8 点）</h3>
+        <p>如果你能等、就想花最少的钱，618 是大家电全年最值得等的窗口，但要等约半年。</p>
+        <ul>
+          <li>最佳：<b>618 开门红 5 月 30 日 20:00</b>——国补额度足、热门型号库存全。</li>
+          <li>次佳：<b>6 月 17 日 20:00–18 日</b>，但此时部分地区国补可能已紧张、热门款易缺货。</li>
+          <li>中间还有 <b>年货节（次年 1 月中旬）</b>可捡清仓价，但型号偏旧。</li>
+          <li>3–4 月新品发布季，<b>上代旗舰降价清仓</b>，也很划算。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bestdates">
+      <table class="bd">
+        <thead><tr><th>大促节点</th><th>最佳下单日期</th><th>力度 / 适合</th></tr></thead>
+        <tbody>
+          <tr><td>双 12（本次）</td><td class="hi">12 月 4 日 20:00</td><td>清老款尾货，想现在买/送礼可入，别期待最低</td></tr>
+          <tr><td>年货节</td><td>次年 1 月中旬</td><td>清库存价，型号偏旧，预算卡死可选</td></tr>
+          <tr><td>618 开门红</td><td class="hi">5 月 30 日 20:00（全年最佳）</td><td>国补+平台叠加最猛，库存全，大家电首选</td></tr>
+          <tr><td>618 高潮</td><td>6 月 17 日 20:00–18 日</td><td>第二窗口，但国补/库存可能紧张</td></tr>
+          <tr><td>双 11 开门红</td><td>10 月 30 日 20:00</td><td>下半年最强，全品类</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny" style="margin-top:12px;">「最佳下单日期」综合多篇大促攻略与国补节奏得出，属经验性建议（中可信），具体以各平台当年官方节奏为准。</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ================= 6. 来源 & 免责 ================= -->
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">SOURCES & NOTES</div>
+      <h2><span class="num">06</span> 数据来源与免责声明</h2>
+      <p>本页坚持「不编数据」：能查到的都标日期和出处，查不到的、来源单一或会变动的都标了「待核实」。</p>
+    </div>
+
+    <div class="sources">
+      <ol>
+        <li>知乎《2025 年家用按摩椅怎么选？》— 机芯/导轨/气囊科普。zhuanlan.zhihu.com/p/27859398668 <span class="dt">（2025-03）</span></li>
+        <li>知乎《千元级 4D 机芯按摩椅有没有猫腻？拆机实测》— 1D~4D 定义、真伪 4D。zhuanlan.zhihu.com/p/1940820525942289416 <span class="dt">（2025-08）</span></li>
+        <li>知乎《2025 年按摩椅怎么选？6000+ 字干货》— 国标 GB/T 26182-2022 解读、材质/重量。zhuanlan.zhihu.com/p/703565382</li>
+        <li>什么值得买《2025 年按摩椅 618 选购指南》— 荣泰/奥佳华/西屋横评。post.smzdm.com/p/aoqz7gnn/ <span class="dt">（2025-07）</span></li>
+        <li>什么值得买《双十二按摩椅到底怎么选？（付购买攻略）》— 各价位机型。post.smzdm.com/p/a8w2m866/ <span class="dt">（2025-12-06）</span></li>
+        <li>什么值得买《按摩椅推荐之 2026 年 4 月版》— 西屋 S570 降到约 8600。post.smzdm.com/p/al4mkope/ <span class="dt">（2026-04-03）</span></li>
+        <li>什么值得买《花 22800 买荣泰 A70Max 值不值？》— A70Max 双机芯/价格。post.smzdm.com/p/am9m605k/ <span class="dt">（2026-07-18）</span></li>
+        <li>太平洋科技《双十一万元按摩椅全家共用怎么选？》— A52Max 3.0 / 7608TEN+4.0 / 宫和 5108D 价格。family.pconline.com.cn/2183/21837389.html <span class="dt">（2026-10-16）</span></li>
+        <li>什么值得买 奥佳华 OG7608TEN+4.0 爆料 — 8598.6 元。smzdm.com/p/184941560/ <span class="dt">（2026-10-28）</span></li>
+        <li>中关村在线《奥佳华 7608TEN+4.0 京东优惠购》— 9569 元。diy.zol.com.cn/1239/12396852.html <span class="dt">（2026-08-30）</span></li>
+        <li>值值值 奥佳华 OG7608TEN+4.0 价格记录 — 9325~9372 元。zhizhizhi.com/tag/54303 <span class="dt">（2026-02 / 2026-03）</span></li>
+        <li>粉象比价《大促价格复盘与买点监测》— 2026 双 12 节奏、400 款抽查。compare.fenxianglife.com/news/promos/ <span class="dt">（2026-11-27）</span></li>
+        <li>知卡《家电什么时候买最便宜？》— 全年节奏。xyk.nlai.cc 相关文章 <span class="dt">（2026-10-03）</span></li>
+        <li>新浪《618 和双 11 哪个活动力度更大？》— 大家电 618 更优。k.sina.cn 相关文章 <span class="dt">（2026-11-27）</span></li>
+        <li>逛丢 西屋 WMC-S810 爆料 — 国补到手 ≤28199。guangdiu.com/detail.php?id=27546155 <span class="dt">（2026-05-27）</span></li>
+        <li>什么值得买 京东京造 H5S 爆料 — 2499 元历史低价。smzdm.com/p/184970509/ <span class="dt">（10-29）</span></li>
+        <li>中关村在线《京东京造 H5s 2898 元》— diy.zol.com.cn/1053/10536965.html <span class="dt">（2025-09-28）</span></li>
+        <li>V2EX《按摩椅咨询》— 西屋 S570 真实用户反馈（滑轨异响、只修不换）。v2ex.com/t/1050443 <span class="dt">（2024-06）</span></li>
+        <li>中国家电网《荣泰 A70MAX 以 Bi-Stretch 开启按摩机器人新纪元》— AWE2026、定价 29800。sh.cheaa.com/2026/0312/653140.shtml <span class="dt">（2026-03-12）</span></li>
+        <li>奥维云网 / 我的钢铁网《按摩椅行业 2026 双 11 复盘》— 行业量额、品牌份额。news.mysteel.com <span class="dt">（2026-12-02）</span></li>
+      </ol>
+
+      <div class="disclaim">
+        <b>免责与不确定性说明（请务必读）：</b><br>
+        1. 本页<b>价格均非实时</b>，为公开爆料/导购在标注日期的「参考到手价」，会随国补（地区差异大）、优惠券、会员、店铺活动实时变动，购买前请以品牌官方旗舰店与比价工具为准。<br>
+        2. 标注「<b>待核实 / 参考</b>」的价格与参数，来自第三方导购或用户爆料，可能有误差或营销成分，不构成绝对依据；「原价」多为商家标价，通常偏高、不等于真实成交价。<br>
+        3. 机芯「真 3D / 真 4D」、气囊数量、导轨长度等参数，部分来自品牌宣传或测评文，可能存在口径差异；国标 GB/T 26182-2022 为<b>推荐性</b>标准，商家可不严格执行。<br>
+        4. 购买时机（双 12 / 618 等）为综合多篇攻略的经验性结论，各平台每年规则会变，请以当年官方活动页为准。<br>
+        5. 本页仅供选购参考，<b>不构成任何购买承诺或价格保证</b>；如身体有高血压等特殊情况，请先咨询医生是否适合使用按摩椅。
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap inner">
+    <div>按摩椅选购指南（小白也能懂）· 2026 调研版</div>
+    <div>数据采集与整理于 2026-12-02 · 仅供参考 · 价格以官方为准</div>
+  </div>
+</footer>
+
+<button id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+  // nav toggle
+  (function(){
+    var t=document.getElementById('navToggle'),n=document.getElementById('nav');
+    if(t&&n){t.addEventListener('click',function(){n.classList.toggle('open');});}
+    n&&n.addEventListener('click',function(e){if(e.target.tagName==='A')n.classList.remove('open');});
+  })();
+
+  // back to top
+  (function(){
+    var b=document.getElementById('totop');
+    window.addEventListener('scroll',function(){
+      if(window.scrollY>500){b.classList.add('show');}else{b.classList.remove('show');}
+    });
+    b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  })();
+
+  // bar charts (data = [label, value, isLow])
+  function renderBars(id, data){
+    var box=document.getElementById(id);
+    if(!box) return;
+    var vals=data.map(function(d){return d[1];});
+    var max=Math.max.apply(null,vals), min=Math.min.apply(null,vals);
+    var lo=min - (max-min)*0.55; // baseline so differences are visible
+    var span=max-lo;
+    data.forEach(function(d){
+      var col=document.createElement('div'); col.className='barcol';
+      var h=Math.max(10, Math.round((d[1]-lo)/span*100));
+      var v=document.createElement('div'); v.className='v'; v.textContent='¥'+d[1].toLocaleString();
+      var bar=document.createElement('div'); bar.className='barv'+(d[2]?' low':''); bar.style.height=h+'%';
+      var lab=document.createElement('div'); lab.className='d'; lab.textContent=d[0];
+      col.appendChild(v); col.appendChild(bar); col.appendChild(lab);
+      box.appendChild(col);
+    });
+  }
+  // 奥佳华 7608TEN+ 4.0
+  renderBars('chartA', [
+    ['02/22', 9372, false],
+    ['03/23', 9326, false],
+    ['08/30', 9569, false],
+    ['09/06', 9569, false],
+    ['10/28', 8599, true]
+  ]);
+  // 京东京造 H5S
+  renderBars('chartB', [
+    ['2025-09', 2898, false],
+    ['618', 2959, false],
+    ['2026-10-30', 2499, true]
+  ]);
+</script>
+</body>
+</html>
